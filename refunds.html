@@ -48,6 +48,13 @@ footer.foot a{color:var(--muted);text-decoration:none;margin-right:14px}
 footer.foot a:hover{color:var(--text)}
 
 </style>
+<meta name="theme-color" content="#12161D">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="VerseBack">
 </head>
 <body>
 <div class="wrap">
@@ -90,5 +97,6 @@ footer.foot a:hover{color:var(--text)}
   <div>© 2026 ASW Studio. VerseBack™</div>
 </footer>
 </div>
+<script>if ("serviceWorker" in navigator) navigator.serviceWorker.register("/sw.js").catch(() => {});</script>
 </body>
 </html>

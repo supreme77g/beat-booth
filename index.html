@@ -214,6 +214,13 @@ code{font:500 13px var(--mono);color:var(--text);background:var(--panel2);paddin
   .row.master .spacer{display:none}
 }
 </style>
+<meta name="theme-color" content="#12161D">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="VerseBack">
 </head>
 <body>
 <div class="wrap" id="app">
@@ -1992,5 +1999,6 @@ else restoreSession().then(ok => { S.saveReady = true; if (!ok) loadDemo(); });
 window.__booth = S;
 })();
 </script>
+<script>if ("serviceWorker" in navigator) navigator.serviceWorker.register("/sw.js").catch(() => {});</script>
 </body>
 </html>
